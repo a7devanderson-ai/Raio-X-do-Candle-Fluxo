@@ -1,0 +1,6 @@
+{
+  "name": "Raio-X do Candle & Fluxo (Winprime)",
+  "description": "Painel de leitura de microestrutura, delta de agressão, faixa de lotes 50+ e absorção para day trade no Mini Índice (WINFUT) com componente compacto integrável.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
